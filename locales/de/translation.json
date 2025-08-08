@@ -1,0 +1,12 @@
+{
+  "welcome": "Willkommen bei Iremelin!",
+  "fill_required_fields": "Bitte füllen Sie alle Pflichtfelder aus.",
+  "email_or_nickname_exists": "E-Mail oder Spitzname existiert bereits.",
+  "user_registered": "Benutzer erfolgreich registriert.",
+  "server_error": "Serverfehler.",
+  "user_not_found": "Benutzer nicht gefunden.",
+  "wrong_password": "Falsches Passwort.",
+  "de": "Profil erfolgreich aktualisiert.",
+  "login_success": "Login erfolgreich.",
+  "unauthorized": "Nicht autorisiert. Bitte melden Sie sich an."
+}

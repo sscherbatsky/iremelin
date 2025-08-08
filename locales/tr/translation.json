@@ -1,0 +1,12 @@
+{
+  "welcome": "Iremelin API çalışıyor!",
+  "user_registered": "Kullanıcı başarıyla kayıt oldu.",
+  "email_or_nickname_exists": "Email veya nickname zaten kullanılıyor.",
+  "fill_required_fields": "Lütfen tüm zorunlu alanları doldurun.",
+  "server_error": "Sunucu hatası.",
+  "user_not_found": "Kullanıcı bulunamadı.",
+  "incorrect_password": "Şifre yanlış.",
+  "profile_updated": "Profil başarıyla güncellendi.",
+  "login_success": "Giriş başarılı.",
+  "unauthorized": "Yetkisiz erişim. Lütfen giriş yapın."
+}

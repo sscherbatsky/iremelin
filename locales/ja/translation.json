@@ -1,0 +1,12 @@
+{
+  "welcome": "Iremelinへようこそ！",
+  "fill_required_fields": "必須項目をすべて入力してください。",
+  "email_or_nickname_exists": "メールアドレスまたはニックネームは既に存在します。",
+  "user_registered": "ユーザー登録が成功しました。",
+  "server_error": "サーバーエラー。",
+  "user_not_found": "ユーザーが見つかりません。",
+  "wrong_password": "パスワードが間違っています。",
+  "profile_updated": "プロフィールが正常に更新されました。",
+  "login_success": "ログインに成功しました。",
+  "unauthorized": "認証されていません。ログインしてください。"
+}

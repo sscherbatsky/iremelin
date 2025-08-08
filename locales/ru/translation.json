@@ -1,0 +1,12 @@
+{
+  "welcome": "Добро пожаловать в Iremelin!",
+  "fill_required_fields": "Пожалуйста, заполните все обязательные поля.",
+  "email_or_nickname_exists": "Email или ник уже существует.",
+  "user_registered": "Пользователь успешно зарегистрирован.",
+  "server_error": "Ошибка сервера.",
+  "user_not_found": "Пользователь не найден.",
+  "wrong_password": "Неверный пароль.",
+  "profile_updated": "Профиль успешно обновлен.",
+  "login_success": "Вход выполнен успешно.",
+  "unauthorized": "Нет доступа. Пожалуйста, войдите в систему."
+}
